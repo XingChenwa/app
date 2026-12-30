@@ -25,6 +25,7 @@ jobs:
             exit 0
           fi
           cd tools/download-harness
+          chmod +x run.sh
           ./run.sh
 
       - name: Upload regression logs
